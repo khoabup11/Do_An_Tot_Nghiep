@@ -1,0 +1,203 @@
+.policy-page {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+.policy-hero {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(135deg, #4b2e1f 0%, #39251c 100%);
+  padding: 100px 20px 80px;
+  text-align: center;
+  color: white;
+}
+
+.policy-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.policy-hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+}
+
+.policy-hero-subtitle {
+  font-size: 1.5rem;
+  font-weight: 300;
+  opacity: 0.95;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.policy-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.policy-section {
+  margin-bottom: 50px;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border-left: 4px solid #e8c49e;
+}
+
+.policy-section-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #4b2e1f;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(128, 0, 0, 0.1);
+}
+
+.policy-content-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.policy-content-item {
+  padding: 12px 0;
+  padding-left: 30px;
+  position: relative;
+  color: #1e293b;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.policy-content-item::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #e8c49e;
+  font-weight: bold;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.policy-contact {
+  margin-top: 60px;
+  padding: 40px;
+  background: linear-gradient(135deg, #4b2e1f 0%, #39251c 100%);
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+}
+
+.policy-contact-box {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.policy-contact-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #e8c49e;
+}
+
+.policy-contact-text {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  opacity: 0.95;
+  line-height: 1.7;
+}
+
+.policy-contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.policy-contact-link {
+  display: inline-block;
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #e8c49e;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  min-width: 250px;
+}
+
+.policy-contact-link:hover {
+  background: #e8c49e;
+  color: #4b2e1f;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 204, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .policy-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .policy-hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .policy-container {
+    padding: 60px 15px;
+  }
+
+  .policy-section {
+    padding: 20px;
+  }
+
+  .policy-section-title {
+    font-size: 1.5rem;
+  }
+
+  .policy-contact {
+    padding: 30px 20px;
+  }
+
+  .policy-contact-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .policy-hero {
+    padding: 80px 15px 60px;
+  }
+
+  .policy-hero-title {
+    font-size: 2rem;
+  }
+
+  .policy-content-item {
+    font-size: 0.95rem;
+    padding-left: 25px;
+  }
+
+  .policy-contact-link {
+    min-width: 100%;
+  }
+}
+

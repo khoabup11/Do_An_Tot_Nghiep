@@ -1,0 +1,262 @@
+.store-system-page {
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+}
+
+.store-hero {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(135deg, #4b2e1f 0%, #39251c 100%);
+  padding: 100px 20px 80px;
+  text-align: center;
+  color: white;
+}
+
+.store-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.store-hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+}
+
+.store-hero-subtitle {
+  font-size: 1.5rem;
+  font-weight: 300;
+  opacity: 0.95;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.store-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.store-section {
+  margin-bottom: 80px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #4b2e1f;
+  margin-bottom: 15px;
+  position: relative;
+  letter-spacing: -0.5px;
+}
+
+.title-underline {
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, #4b2e1f, #79543c, #e8c49e);
+  margin: 15px auto 0;
+  border-radius: 2px;
+  animation: expandWidth 0.8s ease-out;
+}
+
+@keyframes expandWidth {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100px;
+  }
+}
+
+.section-description {
+  font-size: 1.1rem;
+  color: #64748b;
+  margin-top: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+
+.stores-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.store-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.store-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  border-color: #e8c49e;
+}
+
+.store-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.store-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.store-card:hover .store-image img {
+  transform: scale(1.1);
+}
+
+.store-info {
+  padding: 24px;
+}
+
+.store-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 16px;
+}
+
+.store-detail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.store-icon {
+  flex-shrink: 0;
+  color: #4b2e1f;
+}
+
+.store-detail a {
+  color: #4b2e1f;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.store-detail a:hover {
+  color: #e8c49e;
+}
+
+.store-finder {
+  background: #f8f9fa;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.store-finder-text {
+  font-size: 1.1rem;
+  color: #1e293b;
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.store-finder-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.store-finder-list li {
+  padding: 12px 0;
+  padding-left: 30px;
+  position: relative;
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.store-finder-list li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #e8c49e;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.store-finder-list li strong {
+  color: #4b2e1f;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .store-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .store-hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .stores-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .store-finder {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .store-hero {
+    padding: 80px 15px 60px;
+  }
+
+  .store-hero-title {
+    font-size: 2rem;
+  }
+
+  .store-container {
+    padding: 60px 15px;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+}
+

@@ -1,0 +1,321 @@
+/* DeliCoffee presentation theme; business logic unchanged. */
+
+/* 01. Bảng màu và biến CSS */
+:root {
+  --deli-espresso: #4b2e1f; --deli-brown: #7a4e2d; --deli-caramel: #c89b6d; --deli-latte: #e6d3bf;
+  --deli-cream: #f6ebdd; --deli-white: #fffaf5;
+}
+
+/* 02. Kiểu chữ và nền trang */
+body { background: var(--deli-cream); color: #39291f; font-family: Arial, Helvetica, sans-serif; }
+.app { background: var(--deli-cream); }
+
+/* 03. Header và tìm kiếm */
+.app .header {
+  background: var(--deli-espresso); padding: 16px clamp(16px, 3vw, 48px); gap: 20px;
+  box-shadow: 0 4px 20px #39251c18; border-bottom: 1px solid #79543c;
+}
+.deli-header-logo { width: 155px; height: auto; display: block; }
+.app .header .search {
+  background: #fff8f1; color: #39291f; border: 1px solid #e6d3bf; border-radius: 25px;
+  padding: 12px 16px;
+}
+.app .header .search:focus { outline: 2px solid #c89b6d; }
+.app .header a:hover { color: #e8c49e; }
+
+/* 04. Trang chủ và banner */
+.main.deli-home {
+  max-width: 1440px; width: 100%; display: block; margin: 24px auto 50px;
+  padding: 0 clamp(14px, 3vw, 40px);
+}
+.deli-home .deli-home-content { display: flex; flex-direction: column; gap: 34px; overflow: visible; width: 100%; }
+.deli-slider { max-width: none; border-radius: 22px; overflow: hidden; box-shadow: 0 12px 34px #4b2e1f16; }
+.deli-slider .swiper-slide { height: auto; }
+.deli-banner-link { display: block; }
+.deli-slider .swiper-slide img { width: 100%; height: auto; display: block; border-radius: 0; }
+.deli-slider .swiper-pagination-bullet { background: #7a4e2d; opacity: .45; }
+.deli-slider .swiper-pagination-bullet-active { background: #4b2e1f; opacity: 1; }
+.deli-editorial-slide {
+  display: grid; grid-template-columns: 1fr 1fr; aspect-ratio: 2/1; background: #e8d1b7;
+  align-items: stretch; overflow: hidden;
+}
+.deli-editorial-slide>img { height: 100% !important; object-fit: cover; min-height: 0; }
+.deli-slide-copy {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+  padding: clamp(22px, 5vw, 75px); gap: 16px; min-width: 0;
+}
+.deli-slide-copy>span, .deli-section-heading>span {
+  font-size: 11px; font-weight: 700; letter-spacing: 2px; color: #875637;
+}
+.deli-slide-copy h2 {
+  font-family: Georgia, serif; font-size: clamp(25px, 3.6vw, 54px); line-height: 1.1; color: #4b2e1f;
+}
+.deli-slide-copy p { font-size: clamp(13px, 1.3vw, 18px); color: #563e2c; }
+.deli-cta {
+  display: inline-flex; background: #4b2e1f; color: white !important; padding: 12px 20px;
+  border-radius: 30px; font-weight: 700; text-decoration: none;
+}
+.deli-quality-slide { background: #f5e6d3; }
+.deli-quality-slide>img { object-fit: contain; padding: 20px; }
+.deli-quality-document { display: block; width: min(100%, 650px); margin: 20px auto; border-radius: 16px; }
+
+/* 05. Danh mục sản phẩm và dịch vụ */
+.deli-categories { padding: 18px 0 4px; }
+.deli-section-heading { text-align: center; margin-bottom: 22px; }
+.deli-section-heading h2 {
+  font-family: Georgia, serif; color: #4b2e1f; font-size: clamp(24px, 3vw, 36px); margin: 6px 0;
+}
+.deli-section-heading p { color: #785b46; font-size: 14px; }
+.deli-category-grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 12px; }
+.deli-category-card {
+  min-height: 132px; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 10px; background: #fffaf5; border: 1px solid #e3cbb4;
+  border-radius: 16px; text-align: center; padding: 14px 8px; color: #4b2e1f; text-decoration: none;
+  font-size: 13px; font-weight: 700; line-height: 1.4;
+  transition: transform .2s, background .2s, box-shadow .2s;
+}
+.deli-category-card:hover { background: #ecd9c5; transform: translateY(-4px); box-shadow: 0 8px 16px #4b2e1f12; }
+.deli-category-icon {
+  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+  background: #ead7c2; color: #7a4e2d; font-size: 22px;
+}
+.deli-category-card:focus-visible, .deli-cta:focus-visible { outline: 3px solid #a6774e; outline-offset: 3px; }
+
+/* 06. Sản phẩm và nút mua hàng */
+.app .product-section { background: transparent; padding: 0; margin: 0 0 12px; }
+.app .section-title { color: #4b2e1f; }
+.deli-home .section-title { font-family: Georgia, serif; font-size: clamp(22px, 2.6vw, 32px); }
+.app .product-card-home, .app .product-card {
+  background: #fffaf5; border: 1px solid #e3cbb4; border-radius: 18px;
+  box-shadow: 0 6px 20px #4b2e1f0c; overflow: hidden;
+}
+.app .product-image-wrapper, .app .image-wrapper { background: #efe0cf; }
+.app .product-image-home, .app .product-image { object-fit: contain; }
+.app .product-price-cart-row { background: #fffaf5; }
+.app .product-price-home, .app .product-price { color: #7a4e2d; }
+.app .cart-btn-inline, .app .view-all-btn, .app .checkout-submit-btn {
+  background: #7a4e2d; color: #fff; border-color: #7a4e2d; border-radius: 10px;
+}
+.app .cart-btn-inline:hover, .app .view-all-btn:hover, .app .checkout-submit-btn:hover {
+  background: #4b2e1f; color: #fff;
+}
+.app .checkout-submit-btn:disabled { opacity: .55; cursor: not-allowed; }
+
+/* 07. Footer và nút liên hệ */
+.app .footer { background: #4b2e1f; color: #fff8f1; padding: 42px 0 0; margin-top: 20px; font-size: 14px; }
+.app .footer-container { max-width: 1400px; gap: 32px; padding: 0 clamp(16px, 3vw, 45px) 24px; }
+.app .footer-logo { max-width: 175px; width: 100%; height: auto; }
+.app .footer-title, .app .company-name { color: #e8c49e; font-size: 15px; }
+.app .footer-link, .app .footer-address, .app .footer-phone { font-size: 13px; }
+.app .payment-method-item {
+  font-size: 12px; font-weight: 700; background: #f6ebdd; color: #4b2e1f; padding: 7px 10px;
+}
+.app .footer-bottom { padding: 14px 0; }
+.app .floating-buttons button, .app .floating-buttons a { background-color: #7a4e2d; }
+
+@media (max-width:1100px) {
+  .deli-category-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+@media (max-width:700px) {
+  .main.deli-home { margin: 14px auto 30px; }
+  .deli-home .deli-home-content { gap: 22px; }
+  .deli-category-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .deli-category-card { min-height: 100px; font-size: 12px; padding: 10px 5px; }
+  .deli-category-icon { width: 40px; height: 40px; font-size: 18px; }
+  .deli-editorial-slide { aspect-ratio: auto; min-height: 290px; grid-template-columns: 1fr 1fr; }
+  .deli-slide-copy { padding: 16px; gap: 8px; }
+  .deli-slide-copy h2 { font-size: 23px; }
+  .deli-slide-copy p { font-size: 12px; }
+  .deli-slide-copy>span { font-size: 9px; letter-spacing: 1px; }
+  .deli-cta { font-size: 12px; padding: 9px 12px; }
+  .deli-quality-slide>img { padding: 5px; }
+  .app .header { padding: 12px 16px; gap: 10px; }
+  .deli-header-logo { width: 130px; }
+  .app .footer { padding-top: 24px; }
+}
+
+/* V2: Vietnamese-safe typography, compact hero, refined voucher cards. */
+.app .deli-slide-copy h2, .app .deli-section-heading h2, .app .deli-home .section-title, .app .deli-promo-heading h2 {
+  font-family: Arial, "Segoe UI", Tahoma, sans-serif; letter-spacing: normal; word-break: normal;
+  overflow-wrap: normal; font-weight: 700; line-height: 1.18;
+}
+.app .deli-slide-copy h2 { font-size: clamp(25px, 3.1vw, 46px); margin: 0; }
+.app .deli-slide-copy { padding: clamp(20px, 4vw, 58px); gap: 12px; }
+.app .deli-slide-copy p { margin: 0; line-height: 1.55; }
+.deli-slider { background: #ead4bb; }
+.deli-slider .swiper-slide { height: auto; }
+.deli-slider .deli-banner-link, .deli-slider .deli-editorial-slide {
+  height: clamp(320px, 32vw, 460px); aspect-ratio: auto;
+}
+.deli-slider .deli-banner-link img { width: 100%; height: 100%; object-fit: contain; background: #e9cfb2; }
+.deli-slider .deli-editorial-slide>img {
+  height: 100% !important; width: 100%; object-fit: cover; min-height: 0; min-width: 0;
+}
+.deli-farm-slide { background: #efe0cf; }
+.deli-farm-slide>img { object-fit: cover; }
+.deli-home .deli-home-content { gap: 24px; }
+.deli-categories { padding: 6px 0 0; }
+.deli-section-heading { margin-bottom: 16px; }
+.deli-category-card { min-height: 108px; }
+.deli-home .promo-code-section { margin: 6px 0 12px; }
+.deli-promo-heading { margin-bottom: 14px; }
+.deli-promo-heading>span { font-size: 11px; letter-spacing: 1.6px; font-weight: 700; color: #875637; }
+.deli-promo-heading h2 { color: #4b2e1f; font-size: 24px; margin: 4px 0; }
+.deli-home .promo-codes-grid-home {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); max-width: 100%; gap: 16px;
+}
+.deli-home .promo-code-card-home {
+  max-width: 460px; background: #fffaf5; border: 1px solid #d9b99a; border-radius: 16px;
+  box-shadow: none;
+}
+.deli-home .promo-code-card-home::before {
+  background: repeating-linear-gradient(0deg, transparent 0 8px, #c89b6d 8px 16px);
+}
+.deli-home .promo-code-card-content-home { padding: 15px 20px; }
+.deli-home .promo-code-description-home { margin-bottom: 12px; }
+.deli-home .promo-conditions-btn { color: #7a4e2d; }
+.app .footer-column-about p { margin-bottom: 8px; }
+.app .footer-column-about .footer-link { overflow-wrap: anywhere; }
+.app :is(.about-hero, .store-hero, .announcement-hero, .policy-hero, .affiliate-hero, .catalogue-hero, .contact-hero, .delivery-hero, .consulting-hero, .service-farm-container .intro-section) {
+  background: #ead7c2; color: #4b2e1f;
+}
+.app :is(.about-hero, .store-hero, .announcement-hero, .policy-hero, .affiliate-hero, .catalogue-hero, .contact-hero, .delivery-hero, .consulting-hero, .service-farm-container .intro-section) :is(h1, h2, p) {
+  color: #4b2e1f;
+}
+.app :is(.contact-link, .policy-contact-link, .commitment-link) { color: #7a4e2d; }
+
+@media (max-width:700px) {
+  .deli-slider .deli-banner-link { height: auto; aspect-ratio: 2/1; }
+  .deli-slider .deli-editorial-slide { height: 300px; min-height: 0; }
+  .app .deli-slide-copy { padding: 14px; gap: 8px; }
+  .app .deli-slide-copy h2 { font-size: 22px; }
+  .deli-category-card { min-height: 92px; }
+  .deli-home .deli-home-content { gap: 18px; }
+  .deli-home .promo-code-card-home { max-width: none; }
+}
+
+/* V3: richer hero banners, premium footer, stronger product visuals and hover transitions. */
+.main.deli-home { margin-top: 16px; }
+.deli-slider { border: 1px solid #e5cfb7; background: #ead4bb; box-shadow: 0 18px 38px rgba(75, 46, 31, .14); }
+.deli-slider .deli-banner-link, .deli-slider .deli-full-banner {
+  display: block; height: clamp(320px, 29vw, 440px); overflow: hidden;
+}
+.deli-slider .deli-banner-link img {
+  width: 100%; height: 100%; object-fit: cover; background: #e9cfb2;
+  transition: transform .9s ease, filter .6s ease;
+}
+.deli-slider .swiper-slide-active .deli-banner-link img { transform: scale(1); }
+.deli-slider .deli-editorial-slide { height: clamp(320px, 29vw, 440px); background: #e8d1b7; }
+.deli-slider .deli-editorial-slide>img { transition: transform .8s ease; }
+.deli-slider .swiper-slide-active .deli-editorial-slide>img { transform: scale(1.03); }
+.deli-slide-copy p { max-width: 580px; }
+.deli-categories { padding-top: 0; }
+.deli-category-card {
+  transition: transform .25s ease, box-shadow .25s ease, background .25s ease, border-color .25s ease;
+}
+.deli-category-card:hover { border-color: #c89b6d; }
+.app .product-card-home, .app .product-card {
+  transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+.app .product-card-home:hover, .app .product-card:hover {
+  transform: translateY(-6px); box-shadow: 0 18px 34px rgba(75, 46, 31, .16); border-color: #d4b08a;
+}
+.app .product-image-home, .app .product-image { transition: transform .45s ease; }
+.app .product-card-home:hover .product-image-home, .app .product-card:hover .product-image { transform: scale(1.035); }
+.app .cart-btn-inline, .app .view-all-btn, .app .checkout-submit-btn, .deli-cta, .deli-home .promo-copy-btn {
+  transition: transform .2s ease, box-shadow .25s ease, background .25s ease;
+}
+.app .cart-btn-inline:hover, .app .view-all-btn:hover, .app .checkout-submit-btn:hover, .deli-cta:hover, .deli-home .promo-copy-btn:hover {
+  transform: translateY(-2px); box-shadow: 0 10px 18px rgba(75, 46, 31, .18);
+}
+.app .footer {
+  background: linear-gradient(135deg, #4b2e1f 0%, #5f3823 52%, #6d4126 100%); color: #fff8f1;
+  padding: 46px 0 0; margin-top: 28px; border-top: 1px solid rgba(255, 255, 255, .08);
+}
+.app .footer-container { max-width: 1400px; gap: 34px; padding: 0 clamp(16px, 3vw, 45px) 28px; }
+.app .footer-column-about { max-width: 330px; }
+.app .footer-logo-wrapper { margin-bottom: 14px; }
+.app .footer-logo { max-width: 190px; }
+.app .company-name { font-size: 24px; margin-bottom: 14px; color: #f3d8b6; }
+.app .footer-info-stack { display: flex; flex-direction: column; gap: 10px; }
+.app .footer-icon-line { display: flex; align-items: flex-start; gap: 10px; margin: 0; color: #f9ebdb; }
+.app .footer-icon { flex: 0 0 auto; margin-top: 3px; color: #e8c49e; }
+.app .footer-title { font-size: 18px; font-weight: 700; margin-bottom: 14px; color: #f3d8b6; position: relative; }
+.app .footer-title::after {
+  content: ""; display: block; width: 52px; height: 2px; background: #c89b6d; margin-top: 8px;
+  border-radius: 999px;
+}
+.app .footer-links { display: flex; flex-direction: column; gap: 10px; padding: 0; margin: 0; list-style: none; }
+.app .footer-link, .app .footer-address, .app .footer-phone {
+  font-size: 15px; line-height: 1.55; color: #fff4ea; text-decoration: none;
+  transition: color .22s ease, transform .22s ease, opacity .22s ease;
+}
+.app .footer-link:hover, .app .footer-phone:hover { color: #f7d3ad; transform: translateX(3px); }
+.app .footer-contact-section { display: flex; flex-direction: column; gap: 12px; }
+.app .footer-contact-item {
+  display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, .08); background: rgba(255, 255, 255, .06);
+  border-radius: 14px; backdrop-filter: blur(4px);
+  transition: transform .22s ease, border-color .22s ease, background .22s ease;
+}
+.app .footer-contact-item:hover {
+  transform: translateY(-3px); border-color: rgba(232, 196, 158, .42);
+  background: rgba(255, 255, 255, .09);
+}
+.app .footer-contact-label { margin: 0 0 4px; font-size: 13px; color: #f3d8b6; }
+.app .footer-phone { font-size: 22px; font-weight: 700; }
+.app .footer-phone-hotline { color: #ffd18f; }
+.app .footer-payment-section { margin-top: 20px; }
+.app .payment-methods { display: flex; flex-wrap: wrap; gap: 10px; }
+.app .payment-method-item {
+  display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 10px 14px;
+  font-size: 13px; font-weight: 700; background: #fff7ee; color: #4b2e1f; border: 1px solid #ead2bb;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, .08);
+}
+.app .payment-method-item svg { font-size: 15px; }
+.app .payment-method-item-momo { background: #f6e4ef; color: #8a275a; border-color: #e9b8d1; }
+.app .footer-bottom { padding: 16px 0; border-top: 1px solid rgba(255, 255, 255, .1); }
+.app .footer-bottom-content { max-width: 1400px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 45px); }
+.app .footer-copyright { margin: 0; text-align: center; color: #f2e2d2; }
+
+@media (max-width: 900px) {
+  .app .company-name { font-size: 20px; }
+  .app .footer-phone { font-size: 18px; }
+  .deli-slider .deli-banner-link, .deli-slider .deli-full-banner, .deli-slider .deli-editorial-slide {
+    height: clamp(280px, 52vw, 380px);
+  }
+}
+
+@media (max-width:700px) {
+  .deli-slider .deli-banner-link, .deli-slider .deli-full-banner { height: 260px; }
+  .deli-slider .deli-editorial-slide { height: 290px; grid-template-columns: 1fr 1fr; }
+  .app .footer { padding-top: 28px; }
+  .app .footer-contact-item { padding: 12px 14px; }
+  .app .footer-title { font-size: 17px; }
+  .app .footer-link, .app .footer-address, .app .footer-phone { font-size: 14px; }
+  .app .payment-method-item { font-size: 12px; padding: 8px 12px; }
+}
+
+/* V3.1 - Khoảng cách đầu trang (chỉ desktop) */
+
+@media (min-width: 901px) {
+  .deli-home .deli-home-content { gap: 16px; }
+  .deli-section-heading { margin-bottom: 14px; }
+  .deli-section-heading h2 { margin: 5px 0; }
+  .deli-section-heading p { margin: 6px 0 0; line-height: 1.5; }
+}
+
+/* 12. Tối ưu đầu trang desktop */
+
+@media (min-width: 1101px) {
+  .app .main.deli-home { margin-top: 16px !important; }
+  .app .deli-slider, .app .deli-slider .swiper, .app .deli-slider .swiper-slide, .app .deli-slider .deli-banner-link, .app .deli-slider .deli-full-banner, .app .deli-slider .deli-editorial-slide {
+    height: 420px !important; min-height: 0 !important; max-height: 420px !important;
+  }
+  .app .deli-home .deli-home-content { gap: 16px !important; }
+  .app .deli-categories { padding-top: 0 !important; margin-top: 0 !important; }
+  .app .deli-section-heading { margin-top: 0; margin-bottom: 16px; }
+  .app .deli-section-heading h2 { margin: 6px 0; }
+  .app .deli-section-heading p { margin: 6px 0 0; line-height: 1.5; }
+}

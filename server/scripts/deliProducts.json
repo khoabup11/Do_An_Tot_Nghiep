@@ -1,0 +1,134 @@
+[
+  {
+    "productCode": "CF001",
+    "name": "Deli Robusta nguyên chất",
+    "brand": "DeliCoffee",
+    "price": 120000,
+    "category": "ca-phe-nguyen-chat",
+    "weight": "500g",
+    "description": "Vị đậm, thích hợp pha phin hoặc pha máy. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF001.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF002",
+    "name": "Deli Arabica cao cấp",
+    "brand": "DeliCoffee",
+    "price": 185000,
+    "category": "ca-phe-nguyen-chat",
+    "weight": "500g",
+    "description": "Hương thơm thanh, vị chua nhẹ. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF002.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF003",
+    "name": "Deli Blend Robusta & Arabica",
+    "brand": "DeliCoffee",
+    "price": 165000,
+    "category": "ca-phe-nguyen-chat",
+    "weight": "500g",
+    "description": "Phối trộn hương thơm và vị đậm. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF003.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF004",
+    "name": "Deli Moka",
+    "brand": "DeliCoffee",
+    "price": 145000,
+    "category": "ca-phe-nguyen-chat",
+    "weight": "250g",
+    "description": "Hương thơm dịu, hậu vị nhẹ. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF004.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF005",
+    "name": "Deli Hòa tan 3 in 1",
+    "brand": "DeliCoffee",
+    "price": 85000,
+    "category": "ca-phe-tien-loi",
+    "weight": "340g (20 gói x 17g)",
+    "description": "Cà phê hòa tan tiện lợi, vị sữa hài hòa. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF005.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF006",
+    "name": "Deli Hòa tan 2 in 1",
+    "brand": "DeliCoffee",
+    "price": 95000,
+    "category": "ca-phe-tien-loi",
+    "weight": "340g (20 gói x 17g)",
+    "description": "Cà phê hòa tan ít đường theo mẫu bao bì. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF006.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF007",
+    "name": "Deli Cappuccino Hazelnut",
+    "brand": "DeliCoffee",
+    "price": 125000,
+    "category": "ca-phe-tien-loi",
+    "weight": "12 gói",
+    "description": "Cappuccino hương hạt phỉ, tiện pha. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF007.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF008",
+    "name": "Deli Drip Bag",
+    "brand": "DeliCoffee",
+    "price": 115000,
+    "category": "ca-phe-tien-loi",
+    "weight": "10 gói",
+    "description": "Cà phê túi lọc treo, pha trực tiếp trên cốc. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF008.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF009",
+    "name": "Deli Phin truyền thống",
+    "brand": "DeliCoffee",
+    "price": 65000,
+    "category": "ca-phe-truyen-thong",
+    "weight": "250g",
+    "description": "Cà phê rang xay dùng với phin Việt Nam. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF009.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF010",
+    "name": "Deli Phin sữa đá",
+    "brand": "DeliCoffee",
+    "price": 75000,
+    "category": "ca-phe-truyen-thong",
+    "weight": "250g",
+    "description": "Cà phê rang xay phù hợp pha cùng sữa đặc và đá. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF010.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF011",
+    "name": "Deli Phin đậm vị",
+    "brand": "DeliCoffee",
+    "price": 135000,
+    "category": "ca-phe-truyen-thong",
+    "weight": "500g",
+    "description": "Cà phê pha phin vị đậm, hậu vị kéo dài. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF011.webp",
+    "inStock": true
+  },
+  {
+    "productCode": "CF012",
+    "name": "Deli Phin đặc biệt",
+    "brand": "DeliCoffee",
+    "price": 175000,
+    "category": "ca-phe-truyen-thong",
+    "weight": "500g",
+    "description": "Dòng cà phê pha phin với hương vị đậm và cân bằng. (Sản phẩm minh họa đồ án.)",
+    "image": "/products/CF012.webp",
+    "inStock": true
+  }
+]
